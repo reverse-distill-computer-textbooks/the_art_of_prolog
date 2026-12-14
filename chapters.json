@@ -1,0 +1,127 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Basic Constructs",
+    "part": "Part I · Logic programs"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Database Programming",
+    "part": "Part I · Logic programs"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Recursive Programming",
+    "part": "Part I · Logic programs"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. The Computation Model of Logic Programs",
+    "part": "Part I · Logic programs"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Theory of Logic Programs",
+    "part": "Part I · Logic programs"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Pure Prolog",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Programming in Pure Prolog",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Arithmetic",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Structure Inspection",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Meta-Logical Predicates",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Cuts and Negation",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Extra-Logical Predicates",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Pragmatics",
+    "part": "Part II · The Prolog language"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Nondeterministic Programming",
+    "part": "Part III · Advanced techniques"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Incomplete Data Structures",
+    "part": "Part III · Advanced techniques"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Parsing with Definite Clause Grammars",
+    "part": "Part III · Advanced techniques"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Second-Order Programming",
+    "part": "Part III · Advanced techniques"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Search Techniques",
+    "part": "Part III · Advanced techniques"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Meta-Interpreters",
+    "part": "Part III · Advanced techniques"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Game-Playing Programs",
+    "part": "Part IV · Applications"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. A Credit Evaluation Expert System",
+    "part": "Part IV · Applications"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. An Equation Solver",
+    "part": "Part IV · Applications"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. A Compiler",
+    "part": "Part IV · Applications"
+  },
+  {
+    "file": "docs/appendix.md",
+    "title": "Appendix. Working with Prolog",
+    "part": "Appendix"
+  }
+]
